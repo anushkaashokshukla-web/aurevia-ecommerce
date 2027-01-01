@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_META -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/av-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+</head>
+<body class="min-h-screen bg-cream-50 text-plum-800 antialiased">
+  <div id="site-header"></div>
+
+  <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <article class="prose-aurevia rounded-3xl border border-blush-200/70 bg-white p-8 shadow-soft sm:p-12">
+      <span class="badge-soft">Legal Documentation</span>
+      <h1 class="mt-4 font-serif text-4xl font-semibold text-plum-900 sm:text-5xl">Cookie Policy</h1>
+      <p class="mt-2 text-xs text-plum-700/60">Last updated: December 26, 2026</p>
+
+      <h2>1. How AUREVIA Uses Cookies</h2>
+      <p>Cookies are small text files stored in your browser to keep core shopping features running reliably. We strictly separate <strong>essential cookies</strong> from optional cookies, and we <strong>never load optional tracking cookies before your explicit consent</strong>.</p>
+
+      <h2>2. Cookie Categories</h2>
+      <ul>
+        <li><strong>Strictly Necessary Cookies (Always Active):</strong> HTTP-only session cookies for customer/admin sign-in security, shopping bag persistence, and saving your cookie consent choice.</li>
+        <li><strong>Preference Cookies (Optional):</strong> Remember non-essential display settings such as recently viewed skincare items.</li>
+        <li><strong>Analytics Cookies (Optional):</strong> Disabled by default until enabled via our Cookie Consent popup.</li>
+        <li><strong>Marketing Cookies (Optional):</strong> Disabled by default until you explicitly opt in.</li>
+      </ul>
+
+      <h2>3. Updating Your Preferences</h2>
+      <p>You can accept all, reject non-essential cookies, or customize each category at any time.</p>
+      <button type="button" id="open-cookie-settings-btn" class="btn-primary mt-2">Manage Cookie Preferences</button>
+    </article>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script>
+    document.getElementById("open-cookie-settings-btn")?.addEventListener("click", () => {
+      if (window.Aurevia && window.Aurevia.openCookieModal) window.Aurevia.openCookieModal();
+    });
+  </script>
+</body>
+</html>

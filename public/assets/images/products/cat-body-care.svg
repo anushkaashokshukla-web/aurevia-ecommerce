@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="AUREVIA Body Care Collection">
+  <defs>
+    <linearGradient id="bgBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9F4"/>
+      <stop offset="50%" stop-color="#FBECEE"/>
+      <stop offset="100%" stop-color="#F4E3D7"/>
+    </linearGradient>
+    <linearGradient id="bottleCream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1E5DC"/>
+      <stop offset="40%" stop-color="#FFFEFC"/>
+      <stop offset="100%" stop-color="#E7D6CB"/>
+    </linearGradient>
+    <linearGradient id="scrubJar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDBECA"/>
+      <stop offset="45%" stop-color="#FBE2E8"/>
+      <stop offset="100%" stop-color="#DCA2B2"/>
+    </linearGradient>
+    <linearGradient id="rgBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D1C6"/>
+      <stop offset="50%" stop-color="#C6878D"/>
+      <stop offset="100%" stop-color="#965661"/>
+    </linearGradient>
+    <filter id="shadowBody" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#82424E" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bgBody)"/>
+  <!-- Soft sun arch backdrop -->
+  <path d="M180 620 L180 340 A220 220 0 0 1 620 340 L620 620 Z" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Stone plinth -->
+  <rect x="130" y="608" width="540" height="62" rx="16" fill="#EFE4D7"/>
+  <rect x="130" y="608" width="540" height="14" rx="7" fill="#FAF4EE"/>
+  <!-- Tall body lotion pump bottle -->
+  <g filter="url(#shadowBody)">
+    <rect x="232" y="258" width="168" height="352" rx="34" fill="url(#bottleCream)" stroke="#E3D2C6" stroke-width="2"/>
+    <rect x="260" y="286" width="20" height="296" rx="10" fill="#FFFFFF" opacity="0.65"/>
+    <!-- Neck & rose gold pump -->
+    <rect x="284" y="218" width="64" height="42" rx="6" fill="url(#rgBody)"/>
+    <rect x="303" y="182" width="26" height="38" fill="url(#rgBody)"/>
+    <path d="M276 184 Q316 170 356 182 L398 188 Q408 192 400 202 L346 196 L276 196 Z" fill="url(#rgBody)"/>
+    <!-- Subtle monogram -->
+    <circle cx="316" cy="432" r="42" fill="none" stroke="url(#rgBody)" stroke-width="1.5" opacity="0.5"/>
+    <text x="316" y="443" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="5" fill="#9E5763" opacity="0.65">AV</text>
+  </g>
+  <!-- Front sugar body polish jar -->
+  <g filter="url(#shadowBody)">
+    <rect x="408" y="444" width="188" height="166" rx="30" fill="url(#scrubJar)" stroke="#E2B2BF" stroke-width="2"/>
+    <rect x="398" y="410" width="208" height="42" rx="12" fill="url(#rgBody)"/>
+    <rect x="430" y="468" width="18" height="118" rx="9" fill="#FFFFFF" opacity="0.48"/>
+    <text x="502" y="538" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="5" fill="#8E4E59" opacity="0.65">AV</text>
+  </g>
+  <!-- Minimalist cream swatch & petals -->
+  <ellipse cx="204" cy="608" rx="28" ry="10" transform="rotate(-10 204 608)" fill="#F7CBD6" opacity="0.8"/>
+  <ellipse cx="614" cy="608" rx="24" ry="9" transform="rotate(14 614 608)" fill="#FAD8E0" opacity="0.88"/>
+</svg>

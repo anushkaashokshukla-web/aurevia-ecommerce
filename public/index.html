@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_META -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/av-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+</head>
+<body class="min-h-screen bg-cream-50 text-plum-800 antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-cream-100 via-blush-50 to-blush-100/70">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
+        <div class="animate-fade-up lg:col-span-6">
+          <span class="badge-soft mb-5">Clean Botanical Skincare • New Collection</span>
+          <h1 class="font-serif text-5xl font-semibold leading-[1.08] tracking-tight text-plum-900 sm:text-6xl lg:text-[68px]">
+            Your Beauty,<br />
+            <span class="italic text-rosegold-500">Your Confidence.</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-base leading-relaxed text-plum-700/85 sm:text-lg">
+            Discover serene, barrier-first skincare infused with damask rosewater, ceramides, Vitamin C, and invisible SPF—crafted to let your natural luminosity shine every day.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="/shop" class="btn-primary px-8 py-3.5">Shop Collection</a>
+            <a href="/categories" class="btn-secondary px-7 py-3.5">Explore Categories</a>
+          </div>
+          <div class="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-blush-200/80 pt-6">
+            <div>
+              <p class="font-serif text-2xl font-bold text-plum-900">100%</p>
+              <p class="text-xs text-plum-700/70">Cruelty-Free</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-bold text-plum-900">pH 5.2</p>
+              <p class="text-xs text-plum-700/70">Barrier Gentle</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-bold text-plum-900">6 Core</p>
+              <p class="text-xs text-plum-700/70">Ritual Lines</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative lg:col-span-6">
+          <div class="relative overflow-hidden rounded-[2rem] border border-white/80 bg-white/60 p-3 shadow-luxe">
+            <img
+              src="/assets/images/hero/hero-banner.jpg"
+              alt="AUREVIA luxury skincare collection featuring gentle cleanser, serum dropper, moisturizer jar, and sunscreen on ivory linen"
+              class="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
+            />
+          </div>
+          <div class="animate-float-slow hidden sm:flex items-center gap-3 rounded-2xl border border-blush-200/80 bg-white/95 px-4 py-3 shadow-soft backdrop-blur absolute -bottom-5 -left-6">
+            <img src="/assets/images/av-logo.svg" alt="AUREVIA Monogram" class="h-10 w-10" />
+            <div>
+              <p class="text-xs font-bold text-plum-900">Free Shipping Over $50</p>
+              <p class="text-[11px] text-rosegold-500">Cash on Delivery available</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Values Bar -->
+    <section class="border-y border-blush-200/60 bg-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-8 sm:px-6 md:grid-cols-4 lg:px-8">
+        <div class="text-center">
+          <p class="font-serif text-lg font-semibold text-plum-900">Dermatologist Inspired</p>
+          <p class="mt-1 text-xs text-plum-700/70">Thoughtfully balanced actives</p>
+        </div>
+        <div class="text-center">
+          <p class="font-serif text-lg font-semibold text-plum-900">Clean Formulations</p>
+          <p class="mt-1 text-xs text-plum-700/70">Paraben &amp; sulfate free</p>
+        </div>
+        <div class="text-center">
+          <p class="font-serif text-lg font-semibold text-plum-900">Sensitive Skin Friendly</p>
+          <p class="mt-1 text-xs text-plum-700/70">Soothing botanical extracts</p>
+        </div>
+        <div class="text-center">
+          <p class="font-serif text-lg font-semibold text-plum-900">Effortless COD Checkout</p>
+          <p class="mt-1 text-xs text-plum-700/70">Pay safely on delivery</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Showcase -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-rosegold-500">Curated Rituals</span>
+          <h2 class="mt-1 font-serif text-4xl font-semibold text-plum-900">Shop by Category</h2>
+        </div>
+        <a href="/categories" class="text-sm font-semibold text-rosegold-500 hover:underline">View all categories &rarr;</a>
+      </div>
+      <div id="home-categories" class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-6">
+        <div class="h-44 rounded-2xl shimmer-line"></div>
+        <div class="h-44 rounded-2xl shimmer-line"></div>
+        <div class="h-44 rounded-2xl shimmer-line"></div>
+        <div class="h-44 rounded-2xl shimmer-line"></div>
+        <div class="h-44 rounded-2xl shimmer-line"></div>
+        <div class="h-44 rounded-2xl shimmer-line"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="bg-gradient-to-b from-white to-blush-50/60 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.18em] text-rosegold-500">Bestsellers</span>
+            <h2 class="mt-1 font-serif text-4xl font-semibold text-plum-900">Signature Glow Essentials</h2>
+          </div>
+          <a href="/shop" class="btn-secondary">Browse Full Shop</a>
+        </div>
+        <div id="home-featured-products" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="h-96 rounded-2xl shimmer-line"></div>
+          <div class="h-96 rounded-2xl shimmer-line"></div>
+          <div class="h-96 rounded-2xl shimmer-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story Split -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-10 overflow-hidden rounded-[2rem] border border-blush-200/80 bg-cream-100 p-6 sm:p-10 lg:grid-cols-2">
+        <div class="overflow-hidden rounded-3xl">
+          <img
+            src="/assets/images/hero/about-ritual.jpg"
+            alt="AUREVIA sunlit skincare shelf with frosted blush glass jars and pink camellia petals"
+            loading="lazy"
+            class="aspect-[4/3] w-full object-cover"
+          />
+        </div>
+        <div class="lg:pl-6">
+          <span class="badge-soft">Our Philosophy</span>
+          <h2 class="mt-4 font-serif text-4xl font-semibold leading-tight text-plum-900">
+            Gentle Science Meets Quiet Luxury
+          </h2>
+          <p class="mt-4 text-sm leading-7 text-plum-700/85 sm:text-base">
+            AUREVIA was born from a simple promise: skincare should calm, nourish, and celebrate the skin you already live in. Every bottle pairs clinically loved ingredients like ceramides, niacinamide, and stabilized Vitamin C with soft botanical textures that turn daily care into a moment of confidence.
+          </p>
+          <a href="/about" class="btn-primary mt-7">Discover Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Blog Preview -->
+    <section class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-rosegold-500">The AUREVIA Journal</span>
+          <h2 class="mt-1 font-serif text-4xl font-semibold text-plum-900">Skincare Wisdom &amp; Guides</h2>
+        </div>
+        <a href="/blog" class="text-sm font-semibold text-rosegold-500 hover:underline">Read all articles &rarr;</a>
+      </div>
+      <div id="home-blogs" class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="h-80 rounded-2xl shimmer-line"></div>
+        <div class="h-80 rounded-2xl shimmer-line"></div>
+        <div class="h-80 rounded-2xl shimmer-line"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pages/home.js"></script>
+</body>
+</html>

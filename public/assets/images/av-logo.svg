@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="AUREVIA AV Monogram Logo">
+  <defs>
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7C2B6"/>
+      <stop offset="35%" stop-color="#C98A8F"/>
+      <stop offset="70%" stop-color="#B76E79"/>
+      <stop offset="100%" stop-color="#8F4F5A"/>
+    </linearGradient>
+    <linearGradient id="softBlush" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9F7"/>
+      <stop offset="100%" stop-color="#FCEEF0"/>
+    </linearGradient>
+    <linearGradient id="goldSheen" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#D4A394" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#E6C7BC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#B76E79" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft blush medallion -->
+  <circle cx="110" cy="110" r="102" fill="url(#softBlush)" stroke="url(#roseGold)" stroke-width="2.2"/>
+  <!-- Delicate inner hairline ring -->
+  <circle cx="110" cy="110" r="92" fill="none" stroke="url(#roseGold)" stroke-width="0.9" stroke-dasharray="2 3" opacity="0.75"/>
+  <!-- Thin botanical accent arc -->
+  <path d="M52 152 Q110 186 168 152" fill="none" stroke="url(#goldSheen)" stroke-width="1.2"/>
+
+  <!-- Small radiant diamond star at top crest -->
+  <path d="M110 27 L112.4 33.6 L119 36 L112.4 38.4 L110 45 L107.6 38.4 L101 36 L107.6 33.6 Z" fill="url(#roseGold)"/>
+
+  <!-- Interlocking AV Monogram -->
+  <!-- Stylized A (left-leaning apex meeting center) -->
+  <path d="M56 146 L94 60 L132 146" fill="none" stroke="url(#roseGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Graceful sweeping crossbar / petal curve for A -->
+  <path d="M68 122 Q94 111 118 121" fill="none" stroke="url(#roseGold)" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Stylized V (interlocking on the right with subtle depth gap) -->
+  <path d="M88 74 L126 160 L164 74" fill="none" stroke="#FFF9F7" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <path d="M88 74 L126 160 L164 74" fill="none" stroke="url(#roseGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Minimal serif terminals -->
+  <line x1="48" y1="146" x2="64" y2="146" stroke="url(#roseGold)" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="124" y1="146" x2="140" y2="146" stroke="url(#roseGold)" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="80" y1="74" x2="96" y2="74" stroke="url(#roseGold)" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="156" y1="74" x2="172" y2="74" stroke="url(#roseGold)" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Bottom subtle lotus dot -->
+  <circle cx="110" cy="183" r="2.8" fill="url(#roseGold)"/>
+  <circle cx="99" cy="181" r="1.4" fill="url(#roseGold)" opacity="0.6"/>
+  <circle cx="121" cy="181" r="1.4" fill="url(#roseGold)" opacity="0.6"/>
+</svg>

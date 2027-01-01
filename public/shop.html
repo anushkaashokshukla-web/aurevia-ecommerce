@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_META -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/av-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+</head>
+<body class="min-h-screen bg-cream-50 text-plum-800 antialiased">
+  <div id="site-header"></div>
+
+  <main class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <!-- Banner Header -->
+    <div class="mb-10 rounded-3xl border border-blush-200/70 bg-gradient-to-r from-blush-100/80 via-cream-100 to-white px-6 py-10 sm:px-10">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-rosegold-500">Beauty &amp; Skincare Collection</span>
+      <h1 class="mt-2 font-serif text-4xl font-semibold text-plum-900 sm:text-5xl">Shop AUREVIA</h1>
+      <p class="mt-2 max-w-2xl text-sm text-plum-700/80 sm:text-base">
+        Search our complete lineup of gentle cleansers, ceramide moisturizers, targeted serums, daily SPF, lip treatments, and silky body care.
+      </p>
+    </div>
+
+    <!-- Filters Toolbar -->
+    <section aria-label="Product Filters" class="mb-8 rounded-2xl border border-blush-200/70 bg-white p-5 shadow-soft">
+      <form id="shop-filter-form" class="grid gap-4 md:grid-cols-12 md:items-end">
+        <div class="md:col-span-4">
+          <label for="filter-q" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Search Products</label>
+          <input id="filter-q" type="search" placeholder="Vitamin C, ceramide, SPF, rose..." class="input-luxe" />
+        </div>
+        <div class="md:col-span-3">
+          <label for="filter-category" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Category</label>
+          <select id="filter-category" class="input-luxe">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+        <div class="md:col-span-2">
+          <label for="filter-max-price" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Max Price ($)</label>
+          <input id="filter-max-price" type="number" min="0" step="1" placeholder="Any" class="input-luxe" />
+        </div>
+        <div class="md:col-span-2">
+          <label for="filter-sort" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Sort By</label>
+          <select id="filter-sort" class="input-luxe">
+            <option value="featured">Featured</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="name_asc">Name: A to Z</option>
+            <option value="newest">Newest Arrivals</option>
+          </select>
+        </div>
+        <div class="md:col-span-1 flex gap-2">
+          <button type="submit" class="btn-primary w-full px-4 py-3 text-xs">Go</button>
+        </div>
+      </form>
+      <div class="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-blush-100 pt-3">
+        <p id="shop-count" class="text-xs font-medium text-plum-700/75">Loading products...</p>
+        <button type="button" id="filter-reset" class="text-xs font-semibold text-rosegold-500 hover:underline">Reset filters</button>
+      </div>
+    </section>
+
+    <!-- Category Pills -->
+    <div id="shop-category-pills" class="mb-8 flex flex-wrap gap-2"></div>
+
+    <!-- Product Grid -->
+    <section aria-label="Product Catalog">
+      <div id="shop-products-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="h-96 rounded-2xl shimmer-line"></div>
+        <div class="h-96 rounded-2xl shimmer-line"></div>
+        <div class="h-96 rounded-2xl shimmer-line"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pages/shop.js"></script>
+</body>
+</html>

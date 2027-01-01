@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_META -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/av-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+</head>
+<body class="min-h-screen bg-cream-50 text-plum-800 antialiased">
+  <div id="site-header"></div>
+
+  <main class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mb-8">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-rosegold-500">Almost Yours</span>
+      <h1 class="mt-1 font-serif text-4xl font-semibold text-plum-900 sm:text-5xl">Checkout</h1>
+    </div>
+
+    <div id="checkout-wrapper" class="grid gap-8 lg:grid-cols-12">
+      <!-- Shipping Form -->
+      <section class="rounded-3xl border border-blush-200/70 bg-white p-6 shadow-soft sm:p-8 lg:col-span-7">
+        <h2 class="font-serif text-2xl font-semibold text-plum-900">Delivery Details</h2>
+        <form id="checkout-form" class="mt-6 space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="co-name" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Full Name</label>
+              <input id="co-name" name="shipping_name" type="text" required class="input-luxe" />
+            </div>
+            <div>
+              <label for="co-contact" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Contact Number</label>
+              <input id="co-contact" name="shipping_contact" type="tel" required class="input-luxe" />
+            </div>
+          </div>
+          <div>
+            <label for="co-email" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Email Address</label>
+            <input id="co-email" name="shipping_email" type="email" required class="input-luxe" />
+          </div>
+          <div>
+            <label for="co-address" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Street Address</label>
+            <textarea id="co-address" name="shipping_address" rows="2" required class="input-luxe"></textarea>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="co-city" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">City</label>
+              <input id="co-city" name="city" type="text" required placeholder="Mumbai" class="input-luxe" />
+            </div>
+            <div>
+              <label for="co-postal" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Postal / PIN Code</label>
+              <input id="co-postal" name="postal_code" type="text" required placeholder="400001" class="input-luxe" />
+            </div>
+          </div>
+          <div>
+            <label for="co-notes" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Delivery Notes (Optional)</label>
+            <input id="co-notes" name="notes" type="text" placeholder="Leave at reception, gift note..." class="input-luxe" />
+          </div>
+
+          <div class="pt-3">
+            <h3 class="font-serif text-xl font-semibold text-plum-900">Payment Method</h3>
+            <label class="mt-3 flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-rosegold-300 bg-blush-50/60 p-4">
+              <input type="radio" name="payment_method" value="Cash on Delivery" checked class="h-4 w-4 accent-rosegold-400" />
+              <div>
+                <p class="text-sm font-semibold text-plum-900">Cash on Delivery (Simulated Payment)</p>
+                <p class="text-xs text-plum-700/75">Pay comfortably when your AUREVIA package arrives. No card required.</p>
+              </div>
+            </label>
+          </div>
+
+          <div id="checkout-error" class="hidden rounded-xl border border-red-200 bg-red-50 px-4 py-2.5 text-xs font-medium text-red-700"></div>
+
+          <button type="submit" id="place-order-btn" class="btn-primary w-full py-4 text-sm">Place Order (Cash on Delivery)</button>
+        </form>
+      </section>
+
+      <!-- Order Summary -->
+      <aside class="lg:col-span-5">
+        <div id="checkout-summary" class="sticky top-24 rounded-3xl border border-blush-200/70 bg-white p-6 shadow-soft sm:p-7">
+          <div class="h-48 rounded-2xl shimmer-line"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pages/checkout.js"></script>
+</body>
+</html>

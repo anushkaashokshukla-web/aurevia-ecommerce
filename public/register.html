@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_META -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/av-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+</head>
+<body class="min-h-screen bg-gradient-to-br from-cream-50 via-blush-50/70 to-cream-100 text-plum-800 antialiased">
+  <div id="site-header"></div>
+
+  <main class="mx-auto flex max-w-lg flex-col items-center px-4 py-12 sm:py-16">
+    <div class="w-full rounded-[2rem] border border-blush-200/80 bg-white p-8 shadow-luxe">
+      <div class="text-center">
+        <img src="/assets/images/av-logo.svg" alt="AUREVIA AV Logo" class="mx-auto h-14 w-14" />
+        <h1 class="mt-4 font-serif text-4xl font-semibold text-plum-900">Join AUREVIA</h1>
+        <p class="mt-1 text-sm text-plum-700/75">Create your beauty account for effortless skincare shopping.</p>
+      </div>
+
+      <form id="register-form" class="mt-7 space-y-4">
+        <div>
+          <label for="reg-name" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Full Name</label>
+          <input id="reg-name" name="name" type="text" required minlength="2" placeholder="Priya Patel" class="input-luxe" />
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="reg-email" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Email Address</label>
+            <input id="reg-email" name="email" type="email" required placeholder="priya@example.com" class="input-luxe" />
+          </div>
+          <div>
+            <label for="reg-contact" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Contact Number</label>
+            <input id="reg-contact" name="contact" type="tel" required placeholder="+91 98765 43210" class="input-luxe" />
+          </div>
+        </div>
+        <div>
+          <label for="reg-address" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Delivery Address</label>
+          <textarea id="reg-address" name="address" rows="2" required minlength="6" placeholder="Apartment, street, city, postal code" class="input-luxe"></textarea>
+        </div>
+        <div>
+          <label for="reg-password" class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-plum-700">Password</label>
+          <input id="reg-password" name="password" type="password" required minlength="6" placeholder="Minimum 6 characters" class="input-luxe" />
+        </div>
+        <div id="auth-error" class="hidden rounded-xl border border-red-200 bg-red-50 px-4 py-2.5 text-xs font-medium text-red-700"></div>
+        <button type="submit" id="register-submit" class="btn-primary w-full py-3.5">Create Account</button>
+      </form>
+
+      <p class="mt-4 text-center text-[11px] text-plum-700/65">
+        By registering, you agree to our <a href="/terms-and-conditions" class="underline text-rosegold-500">Terms</a> and <a href="/privacy-policy" class="underline text-rosegold-500">Privacy Policy</a>.
+      </p>
+      <p class="mt-4 text-center text-sm text-plum-700/80">
+        Already have an account?
+        <a href="/login" class="font-semibold text-rosegold-500 hover:underline">Sign In</a>
+      </p>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pages/auth.js"></script>
+</body>
+</html>

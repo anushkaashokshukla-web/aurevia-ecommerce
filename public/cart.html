@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO_META -->
+  <link rel="icon" type="image/svg+xml" href="/assets/images/av-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+</head>
+<body class="min-h-screen bg-cream-50 text-plum-800 antialiased">
+  <div id="site-header"></div>
+
+  <main class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-rosegold-500">Your Beauty Bag</span>
+        <h1 class="mt-1 font-serif text-4xl font-semibold text-plum-900 sm:text-5xl">Shopping Cart</h1>
+      </div>
+      <a href="/shop" class="text-sm font-semibold text-rosegold-500 hover:underline">&larr; Continue Shopping</a>
+    </div>
+
+    <div id="cart-content">
+      <div class="h-64 rounded-3xl shimmer-line"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/pages/cart.js"></script>
+</body>
+</html>

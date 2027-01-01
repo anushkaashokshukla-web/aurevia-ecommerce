@@ -1,0 +1,37 @@
+{
+  "name": "aurevia-beauty-ecommerce",
+  "version": "1.0.0",
+  "description": "AUREVIA - Beauty and Skincare E-Commerce Web Application (Your Beauty, Your Confidence.)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build:css": "npx tailwindcss -i ./src/styles/input.css -o ./public/css/tailwind.css --minify",
+    "seed": "node src/db/runSeed.js"
+  },
+  "keywords": [
+    "aurevia",
+    "beauty",
+    "skincare",
+    "ecommerce",
+    "nodejs",
+    "express",
+    "sqlite"
+  ],
+  "author": "AUREVIA",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "compression": "^1.7.5",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
